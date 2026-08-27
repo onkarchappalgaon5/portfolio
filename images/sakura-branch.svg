@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f201d"/>
+      <stop offset=".55" stop-color="#62423b"/>
+      <stop offset="1" stop-color="#3b2825"/>
+    </linearGradient>
+    <radialGradient id="flower">
+      <stop offset="0" stop-color="#fff7fa"/>
+      <stop offset=".45" stop-color="#ffd9e7"/>
+      <stop offset="1" stop-color="#ee7fa5"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-opacity=".15"/>
+    </filter>
+  </defs>
+
+  <!-- branches -->
+  <g fill="none" stroke="url(#wood)" stroke-linecap="round" filter="url(#shadow)">
+    <path d="M20 80 C180 80 230 125 330 185 C445 255 560 230 735 125" stroke-width="30"/>
+    <path d="M160 120 C185 65 220 35 270 10" stroke-width="13"/>
+    <path d="M280 175 C305 105 355 55 410 30" stroke-width="14"/>
+    <path d="M450 240 C490 145 545 80 620 45" stroke-width="13"/>
+    <path d="M590 205 C660 170 710 120 760 60" stroke-width="11"/>
+    <path d="M95 105 C115 155 110 205 80 260" stroke-width="11"/>
+  </g>
+
+  <!-- blossom clusters -->
+  <g filter="url(#shadow)">
+    <g transform="translate(115 68)">
+      <circle cx="0" cy="0" r="19" fill="url(#flower)"/><circle cx="24" cy="2" r="19" fill="url(#flower)"/>
+      <circle cx="12" cy="-20" r="19" fill="url(#flower)"/><circle cx="12" cy="20" r="19" fill="url(#flower)"/>
+      <circle cx="12" cy="0" r="7" fill="#f4b24f"/>
+    </g>
+    <g transform="translate(245 75)">
+      <circle cx="0" cy="0" r="18" fill="url(#flower)"/><circle cx="23" cy="3" r="18" fill="url(#flower)"/>
+      <circle cx="11" cy="-19" r="18" fill="url(#flower)"/><circle cx="11" cy="20" r="18" fill="url(#flower)"/>
+      <circle cx="11" cy="1" r="7" fill="#f4b24f"/>
+    </g>
+    <g transform="translate(365 50)">
+      <circle cx="0" cy="0" r="20" fill="url(#flower)"/><circle cx="25" cy="1" r="20" fill="url(#flower)"/>
+      <circle cx="12" cy="-21" r="20" fill="url(#flower)"/><circle cx="12" cy="21" r="20" fill="url(#flower)"/>
+      <circle cx="12" cy="0" r="7" fill="#f4b24f"/>
+    </g>
+    <g transform="translate(510 112)">
+      <circle cx="0" cy="0" r="18" fill="url(#flower)"/><circle cx="23" cy="2" r="18" fill="url(#flower)"/>
+      <circle cx="11" cy="-19" r="18" fill="url(#flower)"/><circle cx="11" cy="20" r="18" fill="url(#flower)"/>
+      <circle cx="11" cy="1" r="7" fill="#f4b24f"/>
+    </g>
+    <g transform="translate(655 86)">
+      <circle cx="0" cy="0" r="20" fill="url(#flower)"/><circle cx="25" cy="2" r="20" fill="url(#flower)"/>
+      <circle cx="12" cy="-21" r="20" fill="url(#flower)"/><circle cx="12" cy="21" r="20" fill="url(#flower)"/>
+      <circle cx="12" cy="0" r="7" fill="#f4b24f"/>
+    </g>
+    <g transform="translate(765 42)">
+      <circle cx="0" cy="0" r="18" fill="url(#flower)"/><circle cx="22" cy="2" r="18" fill="url(#flower)"/>
+      <circle cx="11" cy="-19" r="18" fill="url(#flower)"/><circle cx="11" cy="20" r="18" fill="url(#flower)"/>
+      <circle cx="11" cy="0" r="7" fill="#f4b24f"/>
+    </g>
+    <g transform="translate(180 185)">
+      <circle cx="0" cy="0" r="16" fill="url(#flower)"/><circle cx="20" cy="1" r="16" fill="url(#flower)"/>
+      <circle cx="10" cy="-17" r="16" fill="url(#flower)"/><circle cx="10" cy="18" r="16" fill="url(#flower)"/>
+      <circle cx="10" cy="0" r="6" fill="#f4b24f"/>
+    </g>
+    <g transform="translate(610 190)">
+      <circle cx="0" cy="0" r="17" fill="url(#flower)"/><circle cx="21" cy="2" r="17" fill="url(#flower)"/>
+      <circle cx="10" cy="-18" r="17" fill="url(#flower)"/><circle cx="10" cy="19" r="17" fill="url(#flower)"/>
+      <circle cx="10" cy="0" r="6" fill="#f4b24f"/>
+    </g>
+  </g>
+</svg>
